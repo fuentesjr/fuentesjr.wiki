@@ -1,4 +1,5 @@
 # ⛰️ Overview
+<img width="128" height="86" alt="Oracle-Cloud" src="https://github.com/user-attachments/assets/107ff751-0c65-4c34-8978-38834097555a" />
 This page documents the process for deploying a Rails application (via Kamal) to Oracle Cloud. Specifically it covers utilizing Kamal to deploy to OCI (Oracle Cloud Infrastructure) compute instances.
 
 # Kamal Configuration
